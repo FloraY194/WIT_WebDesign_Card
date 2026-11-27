@@ -25,10 +25,10 @@ html,body {
 }
 
 .card .left-info {
-    float:left;`
+    float:left;
     width:150px;
     height:100%;
-    background-color: var(--backgroud-color);
+    background-color: var(--card-color);
 
     display:flex;
     flex-direction: column;
@@ -36,7 +36,7 @@ html,body {
     justify-content: space-evenly;
 }
 
-#user-level, #user-point {
+.user-level, .user-point {
     color:white;
     text-align: center;
     text-transform: uppercase;
@@ -59,10 +59,11 @@ html,body {
     text-align: center;
 }
 
-#user-description {
+.user-description {
     padding: 0 10px;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 13px;
+    text-align: left;
 }
 
 .card .right-info .linkedin-link {
@@ -78,3 +79,16 @@ html,body {
 .fa-linkedin-square:hover {
     color:red;
 }
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 920px;
+    margin: 24px auto;
+}
+
+.card-blue   { --card-color: #90aee2; }
+.card-red    { --card-color: #ca6c64; }
+.card-yellow { --card-color: #d1d178; }
+.card-gray   { --card-color: #9f9f9f; }
